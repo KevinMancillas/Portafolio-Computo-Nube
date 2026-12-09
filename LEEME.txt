@@ -1,0 +1,5 @@
+PORTAFOLIO – CÓMPUTO EN LA NUBE
+Abrir index.html para consultar el sitio localmente.
+Para GitHub Pages, subir el contenido de esta carpeta a la raíz del repositorio y activar Pages desde la rama main, carpeta / (root).
+Antes de publicar, revisar los PDF y capturas para eliminar credenciales, datos de terceros o información sensible; verificar autoría y permisos.
+25 PDF disponibles, 26 actividades, 5 unidades. Falta 3.4. Se utiliza 2.4.1.2 según el PDF del proyecto ITS. PORTAFOLIO.docx es un reporte previo del sitio, no una actividad de la lista.
